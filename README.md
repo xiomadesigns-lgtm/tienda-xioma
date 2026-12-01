@@ -1,2 +1,2 @@
-# tienda-xiomadesigns
+# Xioma Designs Tienda
 tienda xioma
